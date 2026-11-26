@@ -65,6 +65,7 @@ Controller ──► Service ──► Repository ──► Base de datos
 | **Controller** | Recibir el request y devolver una respuesta HTTP | "¿Qué ruta, qué método, qué status code?" |
 | **Service** | Aplicar las reglas de negocio | "¿Qué se puede hacer y cómo?" |
 | **Repository** | Hablar con la base de datos | "¿Cómo se guarda/lee esto?" |
+| **Model** | Modelos de datos | "" |
 
 **La regla de oro**: una capa solo conoce a la de abajo. El controller sabe
 que existe un service; el service NO sabe que existe un controller. El
